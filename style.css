@@ -1,0 +1,99 @@
+*{
+   margin: 0;
+   padding: 0; 
+}
+:root {
+  --color-primary-hover: #03A9F4;
+  --color-white: #FFFFFF;
+  --color-links: #7D7D7D;
+  --color-title-text: #626262;
+  --color-subtitle: #B4AD9E;
+  --font-family: "Playfair Display";
+  --second-family: "Ubuntu";
+}
+html{
+    scroll-behavior: smooth;
+}
+.page-wrapper {
+    padding-top: 71px;
+    padding-bottom: 66px;   
+    margin: 0 auto;
+}
+.nav-wrapper {
+}
+.container {
+   margin-left: 147px;
+   margin-right: 147px; 
+   display: flex;
+   flex-direction: column;
+}
+.nav {
+}
+.nav-list {
+    display: flex;
+    justify-content: center;
+    column-gap: 100px;
+}
+.nav-list-item {
+    list-style: none;
+}
+.nav-list-item-link {
+    text-decoration: none;
+    color: var(--color-links);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.nav-list-item-link:hover{
+    color: var(--color-primary-hover);
+}
+
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 65px;
+    row-gap: 130px;
+    justify-content: center;
+    margin-top: 92px;
+}
+.blog-card {
+    width: 37%;
+    display: flex;
+    flex-direction: column;
+
+}
+.blog-card-img {
+    margin-bottom: 62px;
+}
+.blog-card-text {
+    color: var(--color-subtitle);
+    font-family: var(--second-family);
+    margin-bottom: 32px;
+    font-weight: 300;
+    font-size: 14px;
+}
+.blog-card-title {
+    color: var(--color-title-text);
+    margin-bottom: 40px;
+    font-weight: 400;
+    font-size: 30px;
+}
+.blog-card-content {
+    color: var(--color-title-text);
+}
+.btn{
+    color: var(--color-title-text);
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 14px;
+    padding: 20px 48px;
+    border: 1px solid var(--color-title-text);
+    cursor: pointer;
+    background: none;
+    margin-top: 90px;
+    align-self: center;
+}
+
+.btn:hover{
+    color: var(--color-primary-hover);
+}
