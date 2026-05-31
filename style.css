@@ -92,6 +92,7 @@ html{
     background: none;
     margin-top: 90px;
     align-self: center;
+    transition: 0.3s;
 }
 
 .btn:hover{
